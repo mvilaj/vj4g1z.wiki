@@ -1,5 +1,5 @@
 Sadržaj  
-[1. Uvod](https://github.com/mvilaj/vj4g1z/wiki/Test#1._Uvod)  
+[1. Uvod](https://github.com/mvilaj/vj4g1z/wiki/Test#1.Uvod)  
 d  
 sdf  
 df  
@@ -16,4 +16,4 @@ dfs
 fds  
 dsf  
 sdf  
-#1. Uvod
+#1.Uvod
